@@ -1,5 +1,5 @@
 {
-  "version": "1.6.18",
+  "version": "1.6.19",
   "notes": "Installers for Mac (.dmg), Windows (Setup.exe) and Linux (install.sh).",
   "downloads": {
     "mac": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-macOS-AppleSilicon.zip",
@@ -12,24 +12,24 @@
         "update": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-macOS-AppleSilicon.zip",
         "download": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-macOS-AppleSilicon.pkg",
         "dmg": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-macOS-AppleSilicon.dmg",
-        "updateSha256": "f96d473a1cbcab3a42f3d57eb40adec0221c75e2578cc856a736a9e45c885400"
+        "updateSha256": "3264456d64901316d84dd2a4b2dc0f4c2bba3c70862bef1e0ff9c66a55829054"
       },
       "mac-x64": {
         "update": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-macOS-Intel.zip",
         "download": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-macOS-Intel.pkg",
         "dmg": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-macOS-Intel.dmg",
-        "updateSha256": "1180e27df6e88429392e5ce4aae3dce1743a9bada80ee5c8f4a89094a27449c4"
+        "updateSha256": "f384d9621dd4c10561d0e6b735efc33f7debe09d965978328d6cb12f39d5aa35"
       },
       "win-x64": {
         "update": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-Setup.exe",
         "download": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-Setup.exe",
-        "updateSha256": "04ec9ebcc8ba739d1e60dc7a75909b4abda69a9baecc19c007b49815295b9192"
+        "updateSha256": "2cbc26a4628e5b4d79508a6903254151d258f5fbce1c947abd43e35816c8c574"
       },
       "linux-x64": {
         "update": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-Linux-x64.tar.gz",
         "download": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-Linux-x64.tar.gz",
         "installer": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-install.sh",
-        "updateSha256": "b2e1532895caafe7f2de995d7b0c5937c91bbd29a38639b1942aef7a05e27a5a"
+        "updateSha256": "321db8408f08983cb726cc108cae814781939d9eb6cfe9c38ce837bb7c9756b4"
       }
     },
     "team": {
