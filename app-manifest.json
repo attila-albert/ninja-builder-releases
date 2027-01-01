@@ -1,5 +1,5 @@
 {
-  "version": "1.6.38",
+  "version": "1.6.39",
   "notes": "Installers for Mac (.dmg), Windows (Setup.exe) and Linux (install.sh).",
   "downloads": {
     "mac": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-macOS-AppleSilicon.zip",
@@ -12,20 +12,20 @@
         "update": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-macOS-AppleSilicon.zip",
         "download": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-macOS-AppleSilicon.pkg",
         "dmg": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-macOS-AppleSilicon.dmg",
-        "updateSha256": "7ce6cffde0c53c543caa0d17bd317856eca365e82c759b46a154b5b31eaa8f6e"
+        "updateSha256": "3b679839306e654752dfaff581e8041e040f4cac7f7fccc9a193b8bd3ff96697"
       },
       "mac-x64": {
         "update": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-macOS-Intel.zip",
         "download": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-macOS-Intel.pkg",
         "dmg": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-macOS-Intel.dmg",
-        "updateSha256": "ca2607692a848a5ab44c6feb1c0a0421859f6c50a7a71129dcfbfe32528863bd"
+        "updateSha256": "ba86cd302f46b7f0866950e82e67cb4bf78b199b7313c9a5e35bbd70839a89e8"
       },
       "win-x64": {},
       "linux-x64": {
         "update": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-Linux-x64.tar.gz",
         "download": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-Linux-x64.tar.gz",
         "installer": "https://github.com/attila-albert/ninja-builder-releases/releases/latest/download/Ninja-Builder-install.sh",
-        "updateSha256": "c628f0bc3f0e134e47752ad2edd779f8f5f2e38b8e21103e3411b2a704ed7620"
+        "updateSha256": "ed0300be2787f9d1145eb4afda8fb58c05154d30017b619a39e53b8d3fea860b"
       }
     },
     "team": {
